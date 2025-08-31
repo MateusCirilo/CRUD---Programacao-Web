@@ -1,0 +1,36 @@
+### [GET] Listar todos os clientes
+GET http://localhost:8081/clientes
+Accept: application/json
+
+###
+
+### [GET] Buscar cliente por ID
+GET http://localhost:8081/clientes/1
+Accept: application/json
+
+###
+
+### [POST] Criar novo cliente
+POST http://localhost:8081/clientes
+Content-Type: application/json
+
+{
+  "nome": "Maria Oliveira",
+  "email": "maria.oliveira@email.com"
+}
+
+###
+
+### [PUT] Atualizar cliente existente
+PUT http://localhost:8081/clientes/1
+Content-Type: application/json
+
+{
+  "nome": "Maria Oliveira Atualizada",
+  "email": "maria.atualizada@email.com"
+}
+
+###
+
+### [DELETE] Deletar cliente
+DELETE http://localhost:8081/clientes/1
